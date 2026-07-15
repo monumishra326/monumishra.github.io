@@ -228,4 +228,451 @@ section{padding:6rem 2rem}
 .c-form{background:var(--card);border:1px solid var(--border);border-radius:1.2rem;padding:2.2rem}
 .c-form-title{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;margin-bottom:1.8rem}
 .fg{margin-bottom:1.2rem}
-.fg label{display:block;font-size:.75rem;font-weight:700;color:var(--muted);text-transform:uppercase;lette
+.fg label{display:block;font-size:.75rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.4rem}
+.fg input,.fg textarea{width:100%;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:.5rem;padding:.8rem 1rem;color:var(--text);font-family:inherit;font-size:.88rem;outline:none;transition:.3s;resize:vertical}
+.fg textarea{min-height:110px}
+.fg input:focus,.fg textarea:focus{border-color:var(--cyan);background:rgba(0,245,255,.04);box-shadow:0 0 0 3px rgba(0,245,255,.08)}
+.btn-send{width:100%;padding:.9rem;border:none;border-radius:.5rem;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;font-size:.92rem;font-weight:700;cursor:pointer;transition:.3s;font-family:inherit;box-shadow:0 10px 30px rgba(67,97,238,.35)}
+.btn-send:hover{transform:translateY(-2px);box-shadow:0 20px 50px rgba(67,97,238,.5)}
+
+/* FOOTER */
+footer{background:var(--bg);border-top:1px solid var(--border);padding:2.5rem 2rem;text-align:center}
+.f-name{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;background:linear-gradient(135deg,var(--cyan),var(--blue),var(--violet));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.5rem}
+.f-sub{color:var(--muted);font-size:.82rem;margin-bottom:1.2rem}
+.f-links{display:flex;justify-content:center;gap:1.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.f-links a{color:var(--muted);text-decoration:none;font-size:.82rem;transition:.3s}
+.f-links a:hover{color:var(--cyan)}
+.f-copy{color:var(--muted);font-size:.75rem}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease}
+.reveal.from-left{transform:translateX(-40px)}
+.reveal.from-right{transform:translateX(40px)}
+.reveal.visible{opacity:1;transform:translate(0,0)}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+.reveal.d4{transition-delay:.4s}.reveal.d5{transition-delay:.5s}
+</style>
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-glow"></div>
+<div id="progress"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-wrap">
+    <div class="logo" onclick="scrollTop()">⬡ MONU MISHRA</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#achievements">Impact</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-hire-wrap">
+      <a href="#contact" class="nav-hire">Hire Me</a>
+    </div>
+    <button class="hamburger" id="ham" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="neural-canvas"></canvas>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="badge-dot"></span>🔥 Open to Senior AI / ML Roles</div>
+    <h1 class="hero-name">
+      <span class="name-line1">MONU</span>
+      <span class="name-line2">MISHRA</span>
+    </h1>
+    <div class="hero-sub"><span id="typed-text"></span></div>
+    <p class="hero-tagline">I build AI agents that think, reason, and ship — autonomously.<br/>Turning complex AI research into production systems at enterprise scale.</p>
+    <div class="stats-row">
+      <div class="stat-p">4+<span>Yrs Experience</span></div>
+      <div class="stat-p">500+<span>Enterprise Users</span></div>
+      <div class="stat-p">200+<span>hrs/sprint Saved</span></div>
+      <div class="stat-p">96%<span>Time Reduction</span></div>
+    </div>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">🚀 Explore My Work</a>
+      <a href="#contact" class="btn-outline">📩 Let's Connect</a>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <span class="scroll-arrow">↓</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="profile-card reveal from-left">
+        <div class="avatar-ring">
+          <div class="avatar-inner">MM</div>
+        </div>
+        <div class="p-name">Monu Mishra</div>
+        <div class="p-role">Senior AI Engineer</div>
+        <div class="p-company">HCLTech · Noida, India</div>
+        <div class="p-contacts">
+          <a href="tel:+918923129893" class="p-contact"><span class="p-ci">📞</span><div><div style="font-size:.68rem;color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.06em">Phone</div><div class="p-cv">+91 8923129893</div></div></a>
+          <a href="mailto:monumishra326@gmail.com" class="p-contact"><span class="p-ci">📧</span><div><div style="font-size:.68rem;color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.06em">Email</div><div class="p-cv">monumishra326@gmail.com</div></div></a>
+          <a href="https://linkedin.com/in/monu-mishra-70a664170" target="_blank" class="p-contact"><span class="p-ci">💼</span><div><div style="font-size:.68rem;color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.06em">LinkedIn</div><div class="p-cv">linkedin.com/in/monu-mishra</div></div></a>
+          <a href="https://github.com/monumishra326" target="_blank" class="p-contact"><span class="p-ci">💻</span><div><div style="font-size:.68rem;color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.06em">GitHub</div><div class="p-cv">github.com/monumishra326</div></div></a>
+          <div class="p-contact"><span class="p-ci">📍</span><div><div style="font-size:.68rem;color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:.06em">Location</div><div class="p-cv">Noida, Uttar Pradesh, India</div></div></div>
+        </div>
+        <div class="tags-row">
+          <span class="p-tag">LangGraph</span><span class="p-tag">RAG</span><span class="p-tag">GPT-4o</span>
+          <span class="p-tag">Claude 3.5</span><span class="p-tag">FastAPI</span><span class="p-tag">AWS</span>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="sec-label reveal">About Me</div>
+        <h2 class="sec-title reveal d1">Agentic AI &amp; <span>GenAI Engineer</span></h2>
+        <div class="about-right reveal d2">
+          <p>Senior Agentic AI &amp; GenAI Engineer with <strong style="color:var(--text)">4+ years</strong> of production experience at <strong style="color:var(--text)">HCLTech</strong>, delivering AI systems trusted by 500+ enterprise users across 5+ squads.</p>
+          <p>Specialized in <strong style="color:var(--cyan)">LangGraph multi-agent orchestration</strong>, production RAG pipelines, LLM-as-Judge evaluation, and autonomous workflow automation. Currently pursuing <strong style="color:var(--text)">M.Tech AI/ML at BITS Pilani</strong>.</p>
+        </div>
+        <div class="highlights">
+          <div class="hl reveal d2"><span class="hl-icon">🤖</span><div class="hl-text"><strong>LangGraph Multi-Agent Orchestration</strong> — Production stateful agent systems</div></div>
+          <div class="hl reveal d3"><span class="hl-icon">🔍</span><div class="hl-text"><strong>Production RAG Pipelines</strong> — Hybrid semantic + BM25 + metadata</div></div>
+          <div class="hl reveal d3"><span class="hl-icon">⚖️</span><div class="hl-text"><strong>LLM-as-Judge Frameworks</strong> — Automated quality evaluation at scale</div></div>
+          <div class="hl reveal d4"><span class="hl-icon">🚀</span><div class="hl-text"><strong>Autonomous Workflow Automation</strong> — Zero-touch AI pipelines</div></div>
+          <div class="hl reveal d4"><span class="hl-icon">📚</span><div class="hl-text"><strong>M.Tech AI/ML — BITS Pilani</strong> — Work Integrated Learning (2026–2028)</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:3rem">
+      <div class="sec-label reveal">Measurable Impact</div>
+      <h2 class="sec-title reveal d1" style="justify-content:center">Key <span>Achievements</span></h2>
+    </div>
+    <div class="ach-grid">
+      <div class="ach-card c1 reveal d1"><div class="ach-num" data-target="96" data-suffix="%">0%</div><div class="ach-label">Time Reduction</div><div class="ach-desc">Figma-to-Code agent: design-to-PR in 30 min vs 2-day manual cycle</div></div>
+      <div class="ach-card c2 reveal d2"><div class="ach-num" data-target="200" data-suffix="+">0+</div><div class="ach-label">hrs/sprint Saved</div><div class="ach-desc">Multi-agent SDLC platform across 5+ enterprise squads</div></div>
+      <div class="ach-card c3 reveal d3"><div class="ach-num" data-target="45" data-suffix="%">0%</div><div class="ach-label">Hallucination Drop</div><div class="ach-desc">Reflection loops cut hallucination rate from 22% to 12%</div></div>
+      <div class="ach-card c4 reveal d4"><div class="ach-num" data-target="2" data-suffix="×">0×</div><div class="ach-label">AI Adoption Rate</div><div class="ach-desc">HITL workflows lifted adoption from 40% to 85%</div></div>
+      <div class="ach-card c5 reveal d5"><div class="ach-num" data-target="30" data-suffix="%">0%</div><div class="ach-label">Retrieval Gain</div><div class="ach-desc">Hybrid RAG serving 500+ users at sub-1.8s p95 latency</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="sec-label reveal">Expertise</div>
+    <h2 class="sec-title reveal d1">Technical <span>Skills</span></h2>
+    <p class="sec-desc reveal d2">Full-stack AI expertise from model orchestration to production cloud deployment.</p>
+    <div class="skills-cols">
+      <div>
+        <div class="skill-item reveal"><div class="skill-top"><span>Agentic AI / GenAI</span><span class="skill-pct">95%</span></div><div class="skill-track"><div class="skill-fill" data-w="95"></div></div></div>
+        <div class="skill-item reveal d1"><div class="skill-top"><span>Foundation Models</span><span class="skill-pct">92%</span></div><div class="skill-track"><div class="skill-fill" data-w="92"></div></div></div>
+        <div class="skill-item reveal d2"><div class="skill-top"><span>RAG &amp; Vector Search</span><span class="skill-pct">90%</span></div><div class="skill-track"><div class="skill-fill" data-w="90"></div></div></div>
+      </div>
+      <div>
+        <div class="skill-item reveal d1"><div class="skill-top"><span>Backend / Cloud</span><span class="skill-pct">88%</span></div><div class="skill-track"><div class="skill-fill" data-w="88"></div></div></div>
+        <div class="skill-item reveal d2"><div class="skill-top"><span>ML / NLP</span><span class="skill-pct">85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+        <div class="skill-item reveal d3"><div class="skill-top"><span>Frontend</span><span class="skill-pct">75%</span></div><div class="skill-track"><div class="skill-fill" data-w="75"></div></div></div>
+      </div>
+    </div>
+    <div class="badges-wrap reveal">
+      <div class="badges-title">Core Technologies</div>
+      <div class="badges">
+        <span class="badge">LangGraph</span><span class="badge">LangChain</span><span class="badge">LlamaIndex</span><span class="badge">CrewAI</span><span class="badge">MCP</span><span class="badge">HITL</span><span class="badge">LLM-as-Judge</span><span class="badge">GPT-4o</span><span class="badge">Claude 3.5</span><span class="badge">AWS Bedrock</span><span class="badge">Llama 3</span><span class="badge">Gemini 1.5 Pro</span><span class="badge">Pinecone</span><span class="badge">ChromaDB</span><span class="badge">FAISS</span><span class="badge">BM25</span><span class="badge">Python</span><span class="badge">FastAPI</span><span class="badge">Docker</span><span class="badge">Kubernetes</span><span class="badge">AWS Lambda</span><span class="badge">GitHub Actions</span><span class="badge">React.js</span><span class="badge">TypeScript</span><span class="badge">Transformers</span><span class="badge">RLHF</span><span class="badge">Prompt Engineering</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="sec-label reveal">Work</div>
+    <h2 class="sec-title reveal d1">Featured <span>Projects</span></h2>
+    <p class="sec-desc reveal d2">Production-grade AI systems deployed at enterprise scale.</p>
+    <div class="proj-grid">
+      <div class="proj-card p1 reveal d1">
+        <div class="proj-top"></div>
+        <div class="proj-body">
+          <div class="proj-emoji">🎨</div>
+          <div class="proj-header"><div class="proj-title">Figma-to-Code Agent with LLM-as-Judge</div><div class="proj-metric">96% faster</div></div>
+          <div class="proj-tags"><span class="proj-tag">LangGraph</span><span class="proj-tag">MCP</span><span class="proj-tag">GPT-4o</span><span class="proj-tag">Claude 3.5</span><span class="proj-tag">React</span><span class="proj-tag">FastAPI</span></div>
+          <p class="proj-desc">Fully autonomous 8-step pipeline: Figma MCP extraction → token parsing → React/TypeScript generation → 3-pass code-review subagent → LLM-as-Judge gate → git commit + PR. Became #1 internal dev tool in 2 months.</p>
+          <a href="#" class="proj-link">View Project →</a>
+        </div>
+      </div>
+      <div class="proj-card p2 reveal d2">
+        <div class="proj-top"></div>
+        <div class="proj-body">
+          <div class="proj-emoji">🏗️</div>
+          <div class="proj-header"><div class="proj-title">Multi-Agent SDLC Automation Platform</div><div class="proj-metric">95% aligned</div></div>
+          <div class="proj-tags"><span class="proj-tag">LangGraph</span><span class="proj-tag">GPT-4o</span><span class="proj-tag">AWS Bedrock</span><span class="proj-tag">Pinecone</span></div>
+          <p class="proj-desc">4 specialized agents (BA · PO · QA · Scrum Master) with persistent memory, stateful checkpoints, and HITL gates. Saved 200+ person-hours per sprint across 5+ enterprise squads.</p>
+          <a href="#" class="proj-link">View Project →</a>
+        </div>
+      </div>
+      <div class="proj-card p3 reveal d3">
+        <div class="proj-top"></div>
+        <div class="proj-body">
+          <div class="proj-emoji">🧠</div>
+          <div class="proj-header"><div class="proj-title">Hallucination Reduction via Reflection Loops</div><div class="proj-metric">22%→12%</div></div>
+          <div class="proj-tags"><span class="proj-tag">LangGraph</span><span class="proj-tag">GPT-4o</span><span class="proj-tag">Claude 3.5</span><span class="proj-tag">LLM Eval</span></div>
+          <p class="proj-desc">Generate → Validate → Critique → Retry with custom LLM-as-Judge scoring. Cut hallucination from 22% to 12%. Published as internal enterprise research paper.</p>
+          <a href="#" class="proj-link">View Project →</a>
+        </div>
+      </div>
+      <div class="proj-card p4 reveal d4">
+        <div class="proj-top"></div>
+        <div class="proj-body">
+          <div class="proj-emoji">🔍</div>
+          <div class="proj-header"><div class="proj-title">Enterprise RAG Platform with Retrieval Evaluation</div><div class="proj-metric">30% gain</div></div>
+          <div class="proj-tags"><span class="proj-tag">LangChain</span><span class="proj-tag">Pinecone</span><span class="proj-tag">OpenAI Embeddings</span><span class="proj-tag">FastAPI</span></div>
+          <p class="proj-desc">Hybrid RAG (semantic + BM25 + metadata filtering) ingesting PDF, DOCX, Markdown, web. Served 500+ users with 30% precision gain at sub-1.8s p95 latency.</p>
+          <a href="#" class="proj-link">View Project →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="sec-label reveal">Career</div>
+    <h2 class="sec-title reveal d1">Work <span>Experience</span></h2>
+    <div style="height:2rem"></div>
+    <div class="timeline">
+      <div class="tl-line"></div>
+      <div class="tl-entry reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Oct 2022 – Present · Full-time</div>
+        <div class="tl-co"><span>HCLTech</span></div>
+        <div class="tl-role">Senior Software Engineer — Agentic AI &amp; GenAI · Noida, India</div>
+        <ul class="tl-ul">
+          <li><span>Architected <strong>Figma-to-Code LangGraph agent</strong> with MCP — cut delivery from 2 days to 30 min (96% reduction); became #1 internal dev tool within 2 months.</span></li>
+          <li><span>Designed <strong>multi-agent SDLC platform</strong> with 4 agents — saved 200+ hrs/sprint, raised artifact alignment from 60% to 95% across 5+ squads.</span></li>
+          <li><span>Engineered <strong>self-correcting reflection loops</strong> using LLM-as-Judge; reduced hallucination rate from 22% to 12%. Published internal research paper.</span></li>
+          <li><span>Built <strong>enterprise RAG platform</strong> (LangChain + Pinecone); improved retrieval precision 30%, cut errors from 22% to 6%, served 500+ users.</span></li>
+          <li><span>Implemented <strong>HITL approval workflows</strong> via FastAPI; AI output adoption jumped from 40% to 85%.</span></li>
+          <li><span>Deployed <strong>FastAPI microservices</strong> via Docker + GitHub Actions — 50+ concurrent agent sessions at p95 &lt; 1.8s.</span></li>
+          <li><span>Mentored <strong>4 junior engineers</strong> on LangGraph and multi-agent patterns; cut onboarding time by 40%.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div style="height:2rem"></div>
+    <div class="sec-label reveal">Education</div>
+    <div class="edu-grid">
+      <div class="edu-card reveal d1">
+        <div class="edu-degree">M.Tech — Artificial Intelligence &amp; Machine Learning</div>
+        <div class="edu-uni">BITS Pilani · Work Integrated Learning Programme</div>
+        <div class="edu-date">Jan 2026 – Jan 2028 · Pursuing</div>
+      </div>
+      <div class="edu-card reveal d2">
+        <div class="edu-degree">B.Tech — Mechanical Engineering</div>
+        <div class="edu-uni">A.P.J. Abdul Kalam Technical University (AKTU), Lucknow</div>
+        <div class="edu-date">Jul 2018 – May 2021</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <div class="sec-label reveal">Learning</div>
+    <h2 class="sec-title reveal d1">Certifications &amp; <span>Research</span></h2>
+    <div style="height:2rem"></div>
+    <div class="cert-grid">
+      <div class="cert-card reveal d1"><div class="cert-icon-wrap ci-blue">🤖</div><div><div class="cert-name">AI Agents in LangGraph</div><div class="cert-org">DeepLearning.AI</div><div class="cert-yr">2024</div></div></div>
+      <div class="cert-card reveal d2"><div class="cert-icon-wrap ci-violet">👥</div><div><div class="cert-name">Multi AI Agent Systems with CrewAI</div><div class="cert-org">DeepLearning.AI</div><div class="cert-yr">2024</div></div></div>
+      <div class="cert-card reveal d3"><div class="cert-icon-wrap ci-cyan">🔍</div><div><div class="cert-name">Advanced RAG Applications</div><div class="cert-org">DeepLearning.AI</div><div class="cert-yr">2024</div></div></div>
+      <div class="cert-card reveal d1"><div class="cert-icon-wrap ci-blue">🧠</div><div><div class="cert-name">Generative AI with LLMs</div><div class="cert-org">DeepLearning.AI &amp; AWS · Coursera</div><div class="cert-yr">2024</div></div></div>
+      <div class="cert-card reveal d2"><div class="cert-icon-wrap ci-gold">☁️</div><div><div class="cert-name">Introduction to Generative AI</div><div class="cert-org">Google Cloud</div><div class="cert-yr">2024</div></div></div>
+      <div class="cert-card reveal d3"><div class="cert-icon-wrap ci-violet">📄</div><div><div class="cert-name">Hallucination Reduction via Self-Correcting Reflection Loops</div><div class="cert-org">Research Publication · HCLTech Internal</div><div class="cert-yr">2024</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-label reveal">Connect</div>
+    <h2 class="sec-title reveal d1">Get In <span>Touch</span></h2>
+    <p class="sec-desc reveal d2">Open to Senior AI Engineer, Applied AI, and Agentic AI roles at top product companies.</p>
+    <div class="contact-grid">
+      <div class="c-items">
+        <a href="tel:+918923129893" class="c-item reveal d1"><span class="c-icon">📞</span><div><div class="c-label">Phone</div><div class="c-val">+91 8923129893</div></div></a>
+        <a href="mailto:monumishra326@gmail.com" class="c-item reveal d2"><span class="c-icon">📧</span><div><div class="c-label">Email</div><div class="c-val">monumishra326@gmail.com</div></div></a>
+        <a href="https://linkedin.com/in/monu-mishra-70a664170" target="_blank" class="c-item reveal d3"><span class="c-icon">💼</span><div><div class="c-label">LinkedIn</div><div class="c-val">linkedin.com/in/monu-mishra</div></div></a>
+        <a href="https://github.com/monumishra326" target="_blank" class="c-item reveal d4"><span class="c-icon">💻</span><div><div class="c-label">GitHub</div><div class="c-val">github.com/monumishra326</div></div></a>
+        <div class="c-item reveal d5"><span class="c-icon">📍</span><div><div class="c-label">Location</div><div class="c-val">Noida, Uttar Pradesh, India</div></div></div>
+      </div>
+      <div class="c-form reveal d2">
+        <div class="c-form-title">Send a Message 🚀</div>
+        <div class="fg"><label>Name</label><input type="text" placeholder="Your full name"/></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="your@email.com"/></div>
+        <div class="fg"><label>Message</label><textarea placeholder="Tell me about the role or collaboration you have in mind..."></textarea></div>
+        <button class="btn-send" onclick="sendMsg(this)">🚀 Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="f-name">MONU MISHRA</div>
+  <div class="f-sub">Senior AI Engineer · LangGraph · RAG · Agentic AI · GenAI</div>
+  <div class="f-links">
+    <a href="tel:+918923129893">📞 +91 8923129893</a>
+    <a href="mailto:monumishra326@gmail.com">📧 Email</a>
+    <a href="https://linkedin.com/in/monu-mishra-70a664170" target="_blank">💼 LinkedIn</a>
+    <a href="https://github.com/monumishra326" target="_blank">💻 GitHub</a>
+  </div>
+  <div class="f-copy">© 2025 Monu Mishra · Built with ❤️ and AI</div>
+</footer>
+
+<script>
+// CURSOR
+const cur=document.getElementById('cursor'),glow=document.getElementById('cursor-glow');
+let mx=0,my=0,gx=0,gy=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx-6+'px';cur.style.top=my-6+'px'});
+(function animGlow(){gx+=(mx-gx)*.12;gy+=(my-gy)*.12;glow.style.left=gx-20+'px';glow.style.top=gy-20+'px';requestAnimationFrame(animGlow)})();
+document.querySelectorAll('a,button,.ach-card,.proj-card,.cert-card,.c-item').forEach(el=>{el.addEventListener('mouseenter',()=>cur.style.transform='scale(2.5)');el.addEventListener('mouseleave',()=>cur.style.transform='scale(1)')});
+
+// NEURAL NETWORK CANVAS
+(function(){
+  const c=document.getElementById('neural-canvas'),ctx=c.getContext('2d');
+  let W,H,nodes=[];
+  function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight}
+  resize();window.addEventListener('resize',resize);
+  class Node{
+    constructor(){this.reset()}
+    reset(){this.x=Math.random()*W;this.y=Math.random()*H;this.vx=(Math.random()-.5)*.35;this.vy=(Math.random()-.5)*.35;this.r=Math.random()*2+1;this.pulse=Math.random()*Math.PI*2}
+    update(){this.x+=this.vx;this.y+=this.vy;this.pulse+=.03;if(this.x<0||this.x>W||this.y<0||this.y>H)this.reset()}
+    draw(){const a=(.5+Math.sin(this.pulse)*.3);ctx.beginPath();ctx.arc(this.x,this.y,this.r,0,Math.PI*2);ctx.fillStyle=`rgba(0,245,255,${a*.6})`;ctx.fill();ctx.shadowBlur=8;ctx.shadowColor='rgba(0,245,255,.4)';ctx.fill();ctx.shadowBlur=0}
+  }
+  for(let i=0;i<80;i++)nodes.push(new Node());
+  function loop(){
+    ctx.clearRect(0,0,W,H);
+    for(let i=0;i<nodes.length;i++){
+      for(let j=i+1;j<nodes.length;j++){
+        const d=Math.hypot(nodes[i].x-nodes[j].x,nodes[i].y-nodes[j].y);
+        if(d<130){ctx.beginPath();ctx.strokeStyle=`rgba(67,97,238,${.15*(1-d/130)})`;ctx.lineWidth=.8;ctx.moveTo(nodes[i].x,nodes[i].y);ctx.lineTo(nodes[j].x,nodes[j].y);ctx.stroke()}
+      }
+      nodes[i].update();nodes[i].draw();
+    }
+    requestAnimationFrame(loop);
+  }
+  loop();
+})();
+
+// TYPEWRITER
+(function(){
+  const el=document.getElementById('typed-text');
+  const words=['Senior AI Engineer','LangGraph Architect','RAG Systems Expert','Agentic AI Builder','GenAI Specialist'];
+  let wi=0,ci=0,del=false;
+  function tick(){
+    const w=words[wi];
+    if(!del){el.textContent=w.slice(0,++ci);if(ci===w.length){del=true;setTimeout(tick,1800);return}}
+    else{el.textContent=w.slice(0,--ci);if(ci===0){del=false;wi=(wi+1)%words.length;setTimeout(tick,400);return}}
+    setTimeout(tick,del?45:80);
+  }
+  tick();
+})();
+
+// SCROLL PROGRESS + ACTIVE NAV
+window.addEventListener('scroll',()=>{
+  const s=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
+  document.getElementById('progress').style.width=(s/h*100)+'%';
+  const secs=['about','achievements','skills','projects','experience','certifications','contact'];
+  const links=document.querySelectorAll('.nav-links a');
+  secs.forEach((id,i)=>{
+    const el=document.getElementById(id);
+    if(!el)return;
+    if(s>=el.offsetTop-120&&s<el.offsetTop+el.offsetHeight-120){links.forEach(l=>l.classList.remove('active'));if(links[i])links[i].classList.add('active')}
+  });
+});
+
+// COUNTER ANIMATION
+function animCount(el){
+  const target=+el.dataset.target,suf=el.dataset.suffix||'';
+  let cur=0,dur=1600,start=null;
+  function step(ts){
+    if(!start)start=ts;
+    const p=Math.min((ts-start)/dur,1);
+    const ease=1-Math.pow(1-p,3);
+    cur=Math.floor(ease*target);
+    el.textContent=cur+suf;
+    if(p<1)requestAnimationFrame(step);
+    else el.textContent=target+suf;
+  }
+  requestAnimationFrame(step);
+}
+
+// INTERSECTION OBSERVER
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      // skill bars
+      e.target.querySelectorAll('.skill-fill').forEach(b=>b.style.width=b.dataset.w+'%');
+      // counters
+      if(e.target.classList.contains('ach-card')){
+        const num=e.target.querySelector('.ach-num');
+        if(num&&!num.dataset.done){num.dataset.done='1';animCount(num)}
+      }
+    }
+  });
+},{threshold:.15});
+document.querySelectorAll('.reveal,.ach-card').forEach(el=>io.observe(el));
+
+// SKILL BARS separate observer
+new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.style.width=e.target.dataset.w+'%'});
+},{threshold:.5}).observe;
+document.querySelectorAll('.skill-fill').forEach(b=>{
+  new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.style.width=e.target.dataset.w+'%'})},{threshold:.5}).observe(b);
+});
+
+// CARD TILT
+document.querySelectorAll('.proj-card').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5;
+    const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(600px) rotateY(${x*12}deg) rotateX(${-y*12}deg) translateY(-8px)`;
+  });
+  card.addEventListener('mouseleave',()=>card.style.transform='');
+});
+
+// NAV HAMBURGER
+function toggleMenu(){
+  const nl=document.getElementById('navLinks'),h=document.getElementById('ham');
+  nl.classList.toggle('open');h.classList.toggle('open');
+}
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navLinks').classList.remove('open');document.getElementById('ham').classList.remove('open')}));
+function scrollTop(){window.scrollTo({top:0,behavior:'smooth'})}
+
+// SEND MESSAGE
+function sendMsg(btn){
+  const orig=btn.textContent;
+  btn.textContent='✅ Message Sent!';
+  btn.style.background='linear-gradient(135deg,#06d6a0,#4361ee)';
+  setTimeout(()=>{btn.textContent=orig;btn.style.background=''},3000);
+}
+</script>
+</body>
+</html>
